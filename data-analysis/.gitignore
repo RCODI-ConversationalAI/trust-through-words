@@ -1,0 +1,5 @@
+# Local participant records and derived outputs
+/data/
+/results/
+.ipynb_checkpoints/
+__pycache__/
