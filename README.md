@@ -4,15 +4,14 @@ This repository contains the implementation and research materials for our paper
 
 Paper link: https://doi.org/10.1016/j.chb.2024.108516
 
-## Abstract
+## Analysis summary
 
-Anthropomorphic design has received increasing interest in research on conversational agents (CAs) and artificial intelligence (AI). Research suggests that the design of the agents’ language impacts trust and cognitive load by making the agent more “human-like”. This research seeks to understand the impacts and limits of two dimensions of language-focused anthropomorphism - the agent’s ability to _empathize_ and signal the effort to engage with the users’ feelings through language structure, and the agent’s effort to _systemize_ and take agency to drive the conversation using logic. We advance existing Theories of Mind (ToMs) with Linguistic Empathy to explain how language structure and logic used during the conversation impact two dimensions of system trust and cognitive load through _systemizing_ and _empathizing_. We conducted a behavioral online experiment involving 277 residents who interacted with one of three online systems, varying in their interface’s Systemizing-Empathizing capability: A menu-based interface (MUI) (no Systemizing Ability), a non-empathetic chatbot, and an empathetic chatbot (both with Systemizing Ability and Empathizing Ability). Half of the participants were emotionally disturbed to examine the moderating effects of anger. Our results revealed that systemizing, exhibited by both chatbots, lowers cognitive effort. The ability to empathize through language increased perceived helpfulness. While the empathetic chatbot was generally perceived as more trustworthy, this effect was reversed when users experienced anger: There is an _uncanny valley effect_, where empathizing through words has its limits. These findings advance research on anthropomorphism design and trust in CAs.
+The experiment compared a menu, a nonempathetic chatbot and an empathetic chatbot among 277 participants. Both chatbots had systemizing features. Only the empathetic chatbot had the additional empathizing features. The following results use the archived scores.
 
-## Key Findings
+- Participants reported lower cognitive effort with the nonempathetic chatbot than with the menu. Neither trust outcome supported the increase predicted by H1a.
+- The empathetic chatbot received higher helpfulness ratings in the main-effects model. The trustworthiness difference was larger without anger induction. The comparison within the anger condition was inconclusive.
 
-- Users experience lower cognitive effort with systemizing-capable chatbots compared to menu-based interfaces
-- Empathetic language increases perceived system helpfulness regardless of user's emotional state
-- An "uncanny valley" effect emerges when users are angry: empathetic design can backfire on trustworthiness
+See the [analysis notes](data-analysis/README.md#reproducing-the-analysis) for the corrected Figure 4 labels, the contrast directions and the response key that still needs verification. This summary describes the repository analysis. The publication linked above remains the record of the original article.
 
 ## Overview
 
@@ -43,7 +42,7 @@ The experimental design (Figure 3) outlines our comprehensive methodology, detai
 
 The research employs a between-subjects factorial design with 277 participants, examining how different combinations of systemizing and empathizing capabilities affect user interactions. Our implementation includes carefully controlled language patterns, standardized response templates, and comprehensive data collection mechanisms to ensure robust experimental results.
 
-This repository contains the complete implementation of these systems, along with analysis tools and experimental data, enabling replication and extension of our findings
+The repository includes the experimental systems, analysis notebooks and a public message-level dataset. Participant-level data are excluded.
 
 ## Repository Structure
 
@@ -70,10 +69,7 @@ Detailed instructions for:
 ## Citation
 
 If you use this code or data in your research, please cite:
-    <div className="max-w-4xl mx-auto">
-      <h1 className="text-2xl font-semibold mb-4">
-      </h1>
-      
+
     @article{BRUNSWICKER2024108516,
     title = {Trust through words: The systemize-empathize-effect of language in task-oriented conversational agents},
     journal = {Computers in Human Behavior},
@@ -84,7 +80,7 @@ If you use this code or data in your research, please cite:
     url = {https://www.sciencedirect.com/science/article/pii/S0747563224003844},
     author = {Brunswicker, Sabine and Zhang, Yifan and Rashidian, Christopher and Linna, Daniel W.},
     keywords = {Anthropomorphism, Empathizing-systemizing theory, Theory of mind (ToM), System trust, Cognitive effort, Behavioral online experiment},
-    abstract = {Anthropomorphic design has received increasing interest in research on conversational agents (CAs) and artificial intelligence (AI). Research suggests that the design of the agents' language impacts trust and cognitive load by making the agent more "human-like". This research seeks to understand the impacts and limits of two dimensions of language-focused anthropomorphism - the agent's ability to empathize and signal the effort to engage with the users' feelings through language structure, and the agent's effort to systemize and take agency to drive the conversation using logic. We advance existing Theories of Mind (ToMs) with Emphasizing Ability to explain how language structure and logic used during the conversation impact two dimensions of system trust and cognitive load through systemizing and empathizing. We conducted a behavioral online experiment involving 277 residents who interacted with one of three online systems, varying in their interface's Systemizing-Empathizing capability: A menu-based interface (MUI) (no Systemizing Ability), a non-empathetic chatbot, and an empathetic chatbot (both with Systemizing Ability and Empathizing Ability). Half of the participants were emotionally disturbed to examine the moderating effects of anger. Our results revealed that systemizing, exhibited by both chatbots, lowers cognitive effort. The ability to empathize through language increased perceived helpfulness. While the empathetic chatbot was generally perceived as more trustworthy, this effect was reversed when users experienced anger: There is an uncanny valley effect, where empathizing through words has its limits. These findings advance research on anthropomorphism design and trust in CAs.}
+    }
 
 ## Contact
 
